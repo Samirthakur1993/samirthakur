@@ -1,0 +1,12 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10263f"/>
+      <stop offset="100%" stop-color="#1c3a5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="480" rx="24" fill="url(#bg)"/>
+  <circle cx="240" cy="190" r="80" fill="#c9a24b" opacity="0.9"/>
+  <rect x="110" y="300" width="260" height="140" rx="70" fill="#c9a24b" opacity="0.9"/>
+  <text x="240" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#f8f7f4">Add your photo here</text>
+</svg>
